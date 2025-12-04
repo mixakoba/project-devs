@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins,serif;
+    background: #121212;
+    color: #e4e4e4;
+    line-height: 1.5;
+}
+
+.navbar {
+    width: 100%;
+    padding: 35px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.nav-left {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-right a {
+    margin-left: 35px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #d8d8d8;
+}
+
+.nav-right a:hover {
+    opacity: .8;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.hero-icon {
+    width: 100px;
+}
+
+.hero h1 {
+    margin-top: 20px;
+    font-size: 40px;
+    color: #f38b7c;
+    font-weight: 500;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #b3b3b3;
+}
+
+.filters {
+    width: 100%;
+    padding: 25px 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.filters a {
+    cursor: pointer;
+    color: #b6b6b6;
+}
+
+.filters .active {
+    color: #fff;
+    border-bottom: 1px solid #fff;
+}
+
+.filter-icon {
+    width: 18px;
+    opacity: 0.7;
+}
+
+.articles {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 35px;
+    color:rgba(15, 18, 23, 1);
+    font-weight: 600;
+    font-size: 19px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 337px;
+    height:160px;
+    display: block;
+
+}
+
+.card h3 {
+    padding: 18px 20px 5px 20px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.card p {
+    padding: 0 20px;
+    color: #b7b7b7;
+    font-size: 14px;
+}
+
+.card-footer {
+    padding: 15px 20px 0 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #8f8f8f;
+}
+
+/* PAGINATION */
+.pagination {
+    text-align: center;
+    padding: 40px 0;
+    color: #c9c9c9;
+}
+
+.pagination a {
+    margin: 0 8px;
+    cursor: pointer;
+}
+
+.pagination .number {
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.pagination .active {
+    background: #fff;
+    color: #000;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    padding: 40px 20px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    border-top: 1px solid #333;
+    color: #c7c7c7;
+}
+
+.footer .socials a {
+    margin-left: 20px;
+    color: #8ab4ff;
+    text-decoration: none;
+}
